@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lumen Clinical HUD — MemoMind One</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <main class="shell">
+    <header class="top">
+      <div>
+        <h1>Lumen Clinical HUD</h1>
+        <p class="sub">600×350 GRAY_4 Split Diagram + Dense Korean Notes · Self-Hosted AI Bridge</p>
+      </div>
+      <span id="bridgeStatus" class="badge">Connecting…</span>
+    </header>
+
+    <section class="card">
+      <div class="row between">
+        <h2>Glasses HUD Preview (600×350 · 16-level Green)</h2>
+        <span id="pageIndicator" class="mono">Page 1/1</span>
+      </div>
+      <canvas id="hudCanvas" width="600" height="350"></canvas>
+      <div class="controls">
+        <button id="btnPrev" type="button">◀ Prev</button>
+        <button id="btnNext" type="button">Next ▶</button>
+        <button id="btnSample" type="button">Load Clinical Sample</button>
+        <button id="btnPushHud" type="button" class="primary">Push to Glasses</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="row between">
+        <h2>Voice Query & Privacy Guard</h2>
+        <label class="toggle">
+          <input id="chkClinicalPrivacy" type="checkbox" />
+          <span>Clinical Privacy Mode (Block Mic)</span>
+        </label>
+      </div>
+      <div class="controls">
+        <button id="btnMicStart" type="button" class="primary">Start Opus Capture</button>
+        <button id="btnMicStop" type="button" disabled>Stop Capture</button>
+        <span id="micStats" class="mono">Idle · 16 kHz Opus</span>
+      </div>
+      <div class="query-box">
+        <input id="txtQuery" type="text" placeholder="Ask Lumen (e.g., 가역성 vs 비가역성 치수염 감별)..." />
+        <button id="btnAsk" type="button">Ask Backend</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Self-Hosted Backend Settings</h2>
+      <div class="grid">
+        <label>
+          <span>Lumen Endpoint URL</span>
+          <input id="txtEndpoint" type="url" placeholder="https://your-server.example/cal/v1/chat/completions" />
+        </label>
+        <label>
+          <span>Bearer Token (stored locally via gm.storage)</span>
+          <input id="txtToken" type="password" placeholder="Optional personal token" />
+        </label>
+      </div>
+      <div class="controls">
+        <button id="btnSaveConfig" type="button">Save Config</button>
+        <span id="logLine" class="mono">Ready.</span>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
