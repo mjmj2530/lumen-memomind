@@ -2,7 +2,7 @@
 
 A privacy-first, self-hosted AI assistant and clinical study HUD for **MemoMind One** built on the official **MemoMind Plugin Open Platform (Bridge 2.0 / PhoneSDK + GlassSDK)**.
 
-> **한국어 요약:** 치의학 전공생·의료·연구자를 위한 **600×350 GRAY_4 좌측 고정 도식 + 우측 고밀도 한글 설명 분할 HUD** 및 **자체 호스팅 AI·Opus 음성 수집 플러그인** 프로토타입입니다. 병원 실습·진료실 보호를 위한 **Clinical Privacy Mode(마이크 차단)**를 기본 내장합니다.
+> 한국어 요약: 치의학 전공생·의료·연구자를 위한 600×350 GRAY_4 좌측 고정 도식 + 우측 고밀도 한글 설명 분할 HUD 및 자체 호스팅 AI·Opus 음성 수집 플러그 프로토타입입니다. 병원 실습·진료실 보호를 위한 Clinical Privacy Mode(마이크 차단)를 기본 내장합니다.
 
 ---
 
